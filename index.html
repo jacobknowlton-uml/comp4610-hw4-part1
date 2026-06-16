@@ -1,0 +1,54 @@
+<!--
+File: index.html
+GUI Assignment: Using the jQuery Plugin/UI with Your Dynamic Table - HW4
+Jacob Knowlton, UMass Lowell Computer Science, jacob_knowlton@student.uml.edu
+June 15, 2026
+jQuery validation plugin with table check.
+Sources:
+https://jquery.com/
+https://jqueryvalidation.org/
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HW4 Validation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <h1>HW4 Validation for Table</h1>
+
+  <!-- Table values form -->
+  <form id="tableForm">
+    <p>Enter table values from -50 to 50:</p>
+
+    <label for="minCol">Minimum Column Value:</label>
+    <input type="text" id="minCol" name="minCol">
+
+    <label for="maxCol">Maximum Column Value:</label>
+    <input type="text" id="maxCol" name="maxCol">
+
+    <label for="minRow">Minimum Row Value:</label>
+    <input type="text" id="minRow" name="minRow">
+
+    <label for="maxRow">Maximum Row Value:</label>
+    <input type="text" id="maxRow" name="maxRow">
+
+    <button type="submit">Create Table</button>
+  </form>
+
+  <!-- Table here -->
+  <div id="tableArea"></div>
+
+  <!-- Link to jQuery -->
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+  <!-- jQuery Validation plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.22.1/dist/jquery.validate.min.js"></script>
+
+  <!-- Link to js -->
+  <script src="js/script.js"></script>
+</body>
+</html>
